@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+dist/
+
+# Local runtime data
+reader_profiles.properties
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+Thumbs.db
+Desktop.ini

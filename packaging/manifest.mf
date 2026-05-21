@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: RFIDDesktopApp
+Class-Path: libs/SReaderAPI.jar libs/jssc-2.9.4.jar
+
